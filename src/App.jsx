@@ -1,11 +1,15 @@
 import "./App.css";
-import Banner from "./assets/banner.png";
+import Banner from "./components/Banner";
+
 import Navbar from "./components/Navbar";
 
 function App() {
   return (
     <>
-      <Navbar />
+      <div className="">
+        <Navbar />
+        <Banner />
+      </div>
     </>
   );
 }

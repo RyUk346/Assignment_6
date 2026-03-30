@@ -5,8 +5,8 @@
     "description": "Perfect for beginners to create professional resumes quickly.",
     "price": 9.99,
     "period": "one-time",
-    "tag": "new",
-    "tagType": "new",
+    "tag": "New",
+    "tagType": "New",
     "features": ["20+ templates", "Basic customization", "Export to PDF"],
     "icon": "FileText"
   },
@@ -16,7 +16,7 @@
     "description": "Advanced resume builder with ATS optimization and premium templates.",
     "price": 19.99,
     "period": "one-time",
-    "tag": "popular",
+    "tag": "Popular",
     "tagType": "popular",
     "features": ["100+ templates", "ATS optimization", "Export to PDF & DOCX"],
     "icon": "Star"
@@ -27,7 +27,7 @@
     "description": "Monthly subscription for continuous resume and career improvements.",
     "price": 7.99,
     "period": "monthly",
-    "tag": "best seller",
+    "tag": "Best Seller",
     "tagType": "best-seller",
     "features": [
       "Unlimited resume edits",
@@ -42,7 +42,7 @@
     "description": "All-in-one package for job seekers with premium tools.",
     "price": 49.99,
     "period": "yearly",
-    "tag": "popular",
+    "tag": "Popular",
     "tagType": "popular",
     "features": [
       "Unlimited templates",
@@ -57,8 +57,8 @@
     "description": "Prepare for interviews with AI-powered mock sessions.",
     "price": 14.99,
     "period": "one-time",
-    "tag": "new",
-    "tagType": "new",
+    "tag": "New",
+    "tagType": "New",
     "features": ["Mock interviews", "Common Q&A", "Feedback analysis"],
     "icon": "MessageCircle"
   },
@@ -68,7 +68,7 @@
     "description": "Tools designed for freelancers to build portfolios and proposals.",
     "price": 12.99,
     "period": "monthly",
-    "tag": "best seller",
+    "tag": "Best Seller",
     "tagType": "best-seller",
     "features": ["Portfolio builder", "Proposal templates", "Client tracking"],
     "icon": "Laptop"
@@ -79,7 +79,7 @@
     "description": "Premium resumes tailored for senior-level professionals.",
     "price": 79.99,
     "period": "one-time",
-    "tag": "popular",
+    "tag": "Popular",
     "tagType": "popular",
     "features": [
       "Executive templates",
@@ -94,8 +94,8 @@
     "description": "Affordable tools for students and fresh graduates.",
     "price": 4.99,
     "period": "one-time",
-    "tag": "new",
-    "tagType": "new",
+    "tag": "New",
+    "tagType": "New",
     "features": [
       "Entry-level templates",
       "Internship resume guide",

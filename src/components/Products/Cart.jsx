@@ -13,11 +13,11 @@ const Cart = ({ cart, setCart }) => {
       <h1 className="font-bold text-2xl">Your Cart</h1>
 
       {cart.length === 0 ? (
-        <div className="flex justify-center items-center bg-gray-300 rounded-2xl border min-h-50">
+        <div className="flex justify-center items-center bg-gray-300 rounded-2xl border min-h-50 ">
           <h1>Cart is Empty</h1>
         </div>
       ) : (
-        <div>
+        <div className="space-y-3">
           {cart.map((product) => (
             <div
               key={product.id}
@@ -40,7 +40,7 @@ const Cart = ({ cart, setCart }) => {
           ))}
           <div className="flex justify-between py-4">
             <h1>Total:</h1>
-            <h1>{totalPrice}</h1>
+            <h1>${totalPrice}</h1>
           </div>
           <div>
             <button

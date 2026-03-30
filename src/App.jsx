@@ -1,3 +1,4 @@
+import { useState } from "react";
 import "./App.css";
 import Banner from "./components/Banner";
 
@@ -13,13 +14,18 @@ const getProducts = async () => {
 const productPromise = getProducts();
 
 function App() {
+  const [cart, setCart] = useState([]);
   return (
     <>
       <div className="">
-        <Navbar />
+        <Navbar cart={cart} />
         <Banner />
         <Stats />
-        <Products productPromise={productPromise} />
+        <Products
+          productPromise={productPromise}
+          cart={cart}
+          setCart={setCart}
+        />
       </div>
     </>
   );

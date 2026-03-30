@@ -1,7 +1,8 @@
 import React from "react";
 import { CiShoppingCart } from "react-icons/ci";
 
-const Navbar = () => {
+const Navbar = ({ cart }) => {
+  const totalPrice = cart.reduce((sum, item) => sum + item.price, 0);
   return (
     <div className="border-b border-gray-300 ">
       <div className="navbar bg-base-100 flex justify-between py-4 container mx-auto">
@@ -29,17 +30,17 @@ const Navbar = () => {
               <div className="indicator">
                 <CiShoppingCart />
                 <span className="badge badge-xs -mt-1.5 bg-red-600 rounded-full w-5 h-5 indicator-item text-white">
-                  8
+                  {cart.length}
                 </span>
               </div>
             </div>
             <div
               tabIndex={0}
-              className="card card-compact dropdown-content bg-base-100 z-1 mt-3 w-52 shadow"
+              className="card card-compact dropdown-content bg-base-100 z-1 mt-6 w-52 shadow"
             >
               <div className="card-body">
-                <span className="text-lg font-bold">8 Items</span>
-                <span className="text-info">Subtotal: $999</span>
+                <span className="text-lg font-bold">{cart.length} Items</span>
+                <span className="text-info">Subtotal: ${totalPrice}</span>
                 <div className="card-actions">
                   <button className="btn btn-primary btn-block">
                     View cart

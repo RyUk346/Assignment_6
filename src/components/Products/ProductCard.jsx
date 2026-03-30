@@ -1,0 +1,50 @@
+import React, { useState } from "react";
+import { TiTick } from "react-icons/ti";
+
+const ProductCard = ({ product, cart, setCart }) => {
+  const [buyNow, setBuyNow] = useState(false);
+  const handleBuyNow = () => {
+    setBuyNow(true);
+
+    setTimeout(() => {
+      setBuyNow(false);
+    }, 5000);
+    setCart([...cart, product]);
+  };
+  return (
+    <div className="border-[#F2F2F2F2] border-2 p-6 rounded-2xl relative">
+      <img src={product.icon} alt="" className="h-15 w-15" />
+      <div className="absolute top-2 right-2">{product.tag}</div>
+      <div className="space-y-4">
+        <h1 className="font-bold text-2xl">{product.name}</h1>
+        <p>{product.description}</p>
+        <h1 className="text-2xl font-bold">
+          ${product.price}
+          <span className="font-normal text-[16px] text-[#627382]">
+            /{product.period}
+          </span>
+        </h1>
+        <div>
+          <ul>
+            {product.features.map((feature, i) => (
+              <li key={i} className="flex items-center gap-2 ">
+                <TiTick className="text-[#30B868]" />
+                {feature}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <button
+            onClick={handleBuyNow}
+            className={`btn  text-white w-full px-4 py-3 rounded-3xl ${buyNow ? "bg-green-400" : "bg-linear-to-r from-[#4F39F6] to-[#9514FA]"}`}
+          >
+            {buyNow ? "Added to Cart" : "Buy Now"}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ProductCard;

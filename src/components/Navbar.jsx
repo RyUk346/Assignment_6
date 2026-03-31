@@ -63,9 +63,11 @@ const Navbar = ({ cart }) => {
             >
               <div className="indicator">
                 <CiShoppingCart />
-                <span className="badge badge-xs -mt-1.5 bg-red-600 rounded-full w-5 h-5 indicator-item text-white">
-                  {cart.length}
-                </span>
+                {cart.length > 0 && (
+                  <span className="badge badge-xs -mt-1.5 bg-red-600 rounded-full w-5 h-5 indicator-item text-white">
+                    {cart.length}
+                  </span>
+                )}
               </div>
             </div>
             <div

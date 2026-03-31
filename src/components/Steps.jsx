@@ -13,7 +13,7 @@ const Steps = () => {
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7.5 mx-auto text-center">
-          <div className="relative p-6 bg-white border border-[#F1F1F1] rounded-2xl flex flex-col items-center justify-center min-h-95 space-y-4">
+          <div className="relative p-6 bg-white border border-[#F1F1F1] rounded-2xl flex flex-col items-center justify-center min-h-95 space-y-4 hover:scale-110 transition-transform duration-300">
             <div className="w-25 h-25 bg-[#E1E7FF] rounded-full flex items-center justify-center">
               <img src={userImg} alt="" />
             </div>
@@ -27,7 +27,7 @@ const Steps = () => {
             </p>
           </div>
 
-          <div className="relative p-6 bg-white border border-[#F1F1F1] rounded-2xl flex flex-col items-center justify-center min-h-95 space-y-4">
+          <div className="relative p-6 bg-white border border-[#F1F1F1] rounded-2xl flex flex-col items-center justify-center min-h-95 space-y-4 hover:scale-110 transition-transform duration-300">
             <div className="w-25 h-25 bg-[#E1E7FF] rounded-full flex items-center justify-center">
               <img src={packageImg} alt="" />
             </div>
@@ -40,7 +40,7 @@ const Steps = () => {
             </p>
           </div>
 
-          <div className="relative p-6 bg-white border border-[#F1F1F1] rounded-2xl flex flex-col items-center justify-center min-h-95 space-y-4">
+          <div className="relative p-6 bg-white border border-[#F1F1F1] rounded-2xl flex flex-col items-center justify-center min-h-95 space-y-4 hover:scale-110 transition-transform duration-300">
             <div className="w-25 h-25 bg-[#E1E7FF] rounded-full flex items-center justify-center">
               <img src={rocketImg} alt="" />
             </div>

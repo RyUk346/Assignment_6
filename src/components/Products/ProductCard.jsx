@@ -20,7 +20,7 @@ const ProductCard = ({ product, cart, setCart }) => {
     toast.success("Item Added to cart");
   };
   return (
-    <div className="border-[#F2F2F2F2] border-2 p-6 rounded-2xl relative flex flex-col h-full">
+    <div className="border-[#F2F2F2F2] border-2 p-6 rounded-2xl relative flex flex-col h-full hover:scale-105 transition-transform duration-300">
       <div className="w-15 h-15 rounded-full border border-[#F2F2F2] flex items-center justify-center">
         <img src={product.icon} alt="" className="h-8 w-8" />
       </div>

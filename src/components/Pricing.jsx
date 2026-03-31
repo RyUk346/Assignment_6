@@ -11,7 +11,7 @@ const Pricing = () => {
         </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7.5">
-        <div className="bg-[#F9FAFC] border-2 border-[#F2F2F2] space-y-4 p-6 rounded-2xl flex flex-col h-full">
+        <div className="bg-[#F9FAFC] border-2 border-[#F2F2F2] space-y-4 p-6 rounded-2xl flex flex-col h-full hover:scale-110 transition-transform duration-300">
           <div className="space-y-2">
             <h1 className="font-bold text-2xl">Starter</h1>
             <p className="text-[#627382]">Perfect for getting started</p>
@@ -42,7 +42,7 @@ const Pricing = () => {
           </div>
         </div>
 
-        <div className="relative bg-linear-to-r from-[#4F39F6] via-[#6C2AF8] to-[#9514FA] border-2 border-[#F2F2F2] space-y-4 p-6 rounded-2xl text-white">
+        <div className="relative bg-linear-to-r from-[#4F39F6] via-[#6C2AF8] to-[#9514FA] border-2 border-[#F2F2F2] space-y-4 p-6 rounded-2xl text-white hover:scale-110 transition-transform duration-300">
           <div className="space-y-2">
             <h1 className="font-bold text-2xl">Starter</h1>
             <p className="">Best for professionals</p>
@@ -84,7 +84,7 @@ const Pricing = () => {
           </div>
         </div>
 
-        <div className="bg-[#F9FAFC] border-2 border-[#F2F2F2] space-y-4 p-6 rounded-2xl flex flex-col h-full">
+        <div className="bg-[#F9FAFC] border-2 border-[#F2F2F2] space-y-4 p-6 rounded-2xl flex flex-col h-full hover:scale-110 transition-transform duration-300">
           <div className="space-y-2">
             <h1 className="font-bold text-2xl">Enterprise</h1>
             <p className="text-[#627382]">For teams and businesses</p>

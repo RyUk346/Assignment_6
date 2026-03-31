@@ -1,4 +1,5 @@
 import React from "react";
+import { toast } from "react-toastify";
 
 const Cart = ({ cart, setCart }) => {
   const totalPrice = cart.reduce((sum, item) => sum + item.price, 0);
@@ -6,6 +7,11 @@ const Cart = ({ cart, setCart }) => {
   const handleDelete = (item) => {
     const filteredArray = cart.filter((i) => i.id !== item.id);
     setCart(filteredArray);
+    toast.success("Item Deleted");
+  };
+  const handlePayment = () => {
+    setCart([]);
+    toast.success("Payment Successful");
   };
 
   return (
@@ -44,7 +50,7 @@ const Cart = ({ cart, setCart }) => {
           </div>
           <div>
             <button
-              onClick={() => setCart([])}
+              onClick={handlePayment}
               className="btn w-full bg-linear-to-r from-[#4F39F6] to-[#9514FA] rounded-3xl text-white"
             >
               Proceed To Checkout

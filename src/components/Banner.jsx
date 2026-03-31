@@ -21,7 +21,7 @@ const Banner = () => {
             <h1 className="font-extrabold text-7xl">
               Supercharge Your Digital Workflow
             </h1>
-            <p className="text-[#627382] text-[18px]">
+            <p className="text-[#627382] text-[18px] max-w-145">
               Access premium AI tools, design assets, templates, and
               productivity software—all in one place. Start creating faster
               today. Explore Products

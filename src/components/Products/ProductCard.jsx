@@ -1,15 +1,23 @@
 import React, { useState } from "react";
 import { TiTick } from "react-icons/ti";
+import { toast } from "react-toastify";
 
 const ProductCard = ({ product, cart, setCart }) => {
   const [buyNow, setBuyNow] = useState(false);
   const handleBuyNow = () => {
     setBuyNow(true);
 
-    setTimeout(() => {
-      setBuyNow(false);
-    }, 5000);
+    // setTimeout(() => {
+    //   setBuyNow(false);
+    // }, 5000);
+    const isFound = cart.find((item) => item.id === product.id);
+    if (isFound) {
+      toast.error("Item already in cart");
+      return;
+    }
+
     setCart([...cart, product]);
+    toast.success("Item Added to cart");
   };
   return (
     <div className="border-[#F2F2F2F2] border-2 p-6 rounded-2xl relative">

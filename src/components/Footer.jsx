@@ -31,7 +31,7 @@ const Footer = () => {
         </div>
       </div>
       <div className="bg-[#101727]">
-        <footer className="container mx-auto footer sm:footer-horizontal  text-white p-10 border-b border-[#fafafa33] pt-30 pb-20">
+        <footer className="container md:mx-auto footer sm:footer-horizontal p-4 text-white md:p-10 border-b border-[#fafafa33] pt-30 pb-20">
           <nav>
             <h1 className="text-3xl font-extrabold">DigiTools</h1>
             <p className="max-w-75.5">

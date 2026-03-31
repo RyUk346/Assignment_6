@@ -47,7 +47,7 @@ const Pricing = () => {
             <h1 className="font-bold text-2xl">Starter</h1>
             <p className="">Best for professionals</p>
           </div>
-          <div className="bg-[#FEF3C6] rounded-3xl absolute -top-2 left-1/2 -translate-x-1/2 px-3 py-1.5">
+          <div className="bg-[#FEF3C6] rounded-3xl absolute -top-4.5 left-1/2 -translate-x-1/2 px-3 py-1.5">
             <h1 className="text-[#BB4D00]">Most Popular</h1>
           </div>
           <div>

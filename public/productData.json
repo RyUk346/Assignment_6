@@ -8,7 +8,7 @@
     "tag": "New",
     "tagType": "New",
     "features": ["20+ templates", "Basic customization", "Export to PDF"],
-    "icon": "FileText"
+    "icon": "../src/assets/products/writing_2327400 1.png"
   },
   {
     "id": 2,
@@ -19,7 +19,7 @@
     "tag": "Popular",
     "tagType": "popular",
     "features": ["100+ templates", "ATS optimization", "Export to PDF & DOCX"],
-    "icon": "Star"
+    "icon": "../src/assets/products/operation.png"
   },
   {
     "id": 3,
@@ -34,7 +34,7 @@
       "Cover letter builder",
       "Job tracking"
     ],
-    "icon": "TrendingUp"
+    "icon": "../src/assets/products/social-media.png"
   },
   {
     "id": 4,
@@ -49,7 +49,7 @@
       "ATS score checker",
       "LinkedIn optimization"
     ],
-    "icon": "Briefcase"
+    "icon": "../src/assets/products/design-tool.png"
   },
   {
     "id": 5,
@@ -60,7 +60,7 @@
     "tag": "New",
     "tagType": "New",
     "features": ["Mock interviews", "Common Q&A", "Feedback analysis"],
-    "icon": "MessageCircle"
+    "icon": "../src/assets/products/portfolio.png"
   },
   {
     "id": 6,
@@ -71,7 +71,7 @@
     "tag": "Best Seller",
     "tagType": "best-seller",
     "features": ["Portfolio builder", "Proposal templates", "Client tracking"],
-    "icon": "Laptop"
+    "icon": "../src/assets/products/Freelance.svg"
   },
   {
     "id": 7,
@@ -86,7 +86,7 @@
       "Personal branding",
       "One-on-one consultation"
     ],
-    "icon": "Crown"
+    "icon": "../src/assets/products/resume.svg"
   },
   {
     "id": 8,
@@ -101,6 +101,6 @@
       "Internship resume guide",
       "PDF export"
     ],
-    "icon": "GraduationCap"
+    "icon": "../src/assets/products/portfolio.png"
   }
 ]

@@ -4,8 +4,8 @@ import { CiShoppingCart } from "react-icons/ci";
 const Navbar = ({ cart }) => {
   const totalPrice = cart.reduce((sum, item) => sum + item.price, 0);
   return (
-    <div className="border-b border-gray-300 ">
-      <div className="navbar bg-base-100 flex justify-between py-4 container mx-auto">
+    <div className="border-b bg-base-100 border-gray-300 sticky top-0 z-100">
+      <div className="navbar  flex justify-between py-4 container mx-auto">
         <div className="">
           <div className="dropdown md:hidden">
             <div

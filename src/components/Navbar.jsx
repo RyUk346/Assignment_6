@@ -38,6 +38,12 @@ const Navbar = ({ cart }) => {
               <li>Pricing</li>
               <li>Testimonials</li>
               <li>FAQ</li>
+              <div className="flex flex-col  gap-3 sm:hidden">
+                <a href="">Login</a>
+                <button className="btn bg-linear-to-r from-[#4F39F6] to-[#9514FA] rounded-3xl text-white">
+                  Get Started
+                </button>
+              </div>
             </ul>
           </div>
           <a className="btn btn-ghost bg-linear-to-r from-[#4F39F6] to-[#9514FA] bg-clip-text text-transparent font-black text-3xl">
@@ -62,9 +68,9 @@ const Navbar = ({ cart }) => {
               className="btn btn-ghost btn-circle"
             >
               <div className="indicator">
-                <CiShoppingCart />
+                <CiShoppingCart className="text-xl" />
                 {cart.length > 0 && (
-                  <span className="badge badge-xs -mt-1.5 bg-red-600 rounded-full w-5 h-5 indicator-item text-white">
+                  <span className="badge badge-xs bg-red-600 rounded-full w-5 h-5 indicator-item text-white">
                     {cart.length}
                   </span>
                 )}
@@ -80,10 +86,12 @@ const Navbar = ({ cart }) => {
               </div>
             </div>
 
-            <a href="">Login</a>
-            <button className="btn bg-linear-to-r from-[#4F39F6] to-[#9514FA] rounded-3xl text-white">
-              Get Started
-            </button>
+            <div className="sm:flex items-center gap-3 hidden">
+              <a href="">Login</a>
+              <button className="btn bg-linear-to-r from-[#4F39F6] to-[#9514FA] rounded-3xl text-white">
+                Get Started
+              </button>
+            </div>
           </div>
         </div>
       </div>

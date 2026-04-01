@@ -18,7 +18,7 @@ const Banner = () => {
             <p className="font-medium">New: AI-Powered Tools Available</p>
           </div>
           <div className="space-y-4">
-            <h1 className="font-extrabold text-7xl">
+            <h1 className="font-extrabold text-4xl sm:text-7xl">
               Supercharge Your Digital Workflow
             </h1>
             <p className="text-[#627382] text-[18px] max-w-145">
